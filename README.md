@@ -17,14 +17,44 @@
 [![FastAPI](https://img.shields.io/badge/FastAPI-Astropy-0049CD?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
 [![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-0049CD?logo=mongodb&logoColor=white)](https://mongodb.com)
 
+<br/>
+
+<img src="docs/media/design/hero-laptop.webp" alt="SkyGuide AI on a laptop, set against electric blue" width="900" />
+
 </div>
 
 ---
 
-<!-- ═══════════════════════════════════════════════════════════════
-     DEMO — replace the placeholders below with real captures.
-     Suggested: create a /docs/media folder and drop assets there.
-     ═══════════════════════════════════════════════════════════ -->
+## 🎨 The brand
+
+<div align="center">
+
+*Electric blue, pure black, hard 90° corners, one typeface (Satoshi). The palette is deliberately narrow so the sky can be the only thing that looks busy.*
+
+</div>
+
+<table>
+<tr>
+<td width="40%" align="center" valign="top">
+<img src="docs/media/design/brand-logo-laptop.webp" alt="The SkyGuide AI mark on a laptop floating in a daytime sky" width="100%" /><br/>
+<sub><b>The mark</b>: a lowercase <i>s</i> drawn as a falling star</sub>
+</td>
+<td width="60%" align="center" valign="top">
+<img src="docs/media/design/moodboard-look-up.webp" alt="Moodboard: people looking up at the moon, stars and the night sky" width="100%" /><br/>
+<sub><b>The mood</b>: look up, discover more</sub>
+</td>
+</tr>
+</table>
+
+| Token | Value | Use |
+|---|---|---|
+| Canvas | `#000000` | Every page background |
+| Surfaces | `#0A0A0B` · `#111214` · `#17181B` | Sections, bento tiles, hover |
+| Accent | `#0049CD` / `#1E63FF` | The only saturated hue |
+| Ink | `#F6F6F6` → `#6B6C70` | Hierarchy from grays, never new colors |
+| Radius | `0` | Everywhere, no exceptions |
+
+---
 
 ## 🎬 A look around
 
@@ -113,6 +143,10 @@ SkyGuide AI is not a catalog viewer. It ranks **tonight's actual sky** for **you
 ---
 
 ## 🏗️ Architecture
+
+<div align="center">
+<img src="docs/media/design/satellite.jpg" alt="A satellite in orbit above Earth's limb" width="520" />
+</div>
 
 A distributed three-service system. The split is deliberate: **scientific computation never happens in JavaScript, and the browser never touches the engine.**
 
@@ -300,6 +334,10 @@ skyguide-ai/
 ---
 
 <div align="center">
+
+<img src="docs/media/design/reach-for-the-stars.jpg" alt="A child leaping toward a sky full of stars" width="420" />
+
+### The sky is not the limit. It's just the beginning.
 
 Built by [Rohit Maity](https://github.com/watermelon588)
 
